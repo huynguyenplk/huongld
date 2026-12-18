@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyễn Lý Diệu Hương | Chuyên viên Huấn luyện & Đào tạo Bảo hiểm Nhân thọ</title>
+<meta name="description" content="Portfolio của Nguyễn Lý Diệu Hương – 13 năm kinh nghiệm trong lĩnh vực bảo hiểm nhân thọ, chuyên đào tạo, coaching và phát triển đội ngũ kinh doanh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A2548; --blue:#1063C6; --blue-soft:#EAF2FC; --gold:#FFC20E; --gold-deep:#E0A800;
+  --ink:#1B2433; --muted:#5B6678; --line:#E3E8F0; --bg:#FAFBFD; --white:#fff;
+  --radius:18px; --shadow:0 18px 40px -18px rgba(10,37,72,.28);
+  --head:'Montserrat',Arial,sans-serif; --body:Aptos,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.2;color:var(--navy)}
+.container{width:min(1160px,92%);margin:0 auto}
+section{padding:96px 0}
+.eyebrow{font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);display:inline-flex;align-items:center;gap:10px;margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--gold);border-radius:3px}
+.section-title{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin-bottom:18px}
+.section-lead{color:var(--muted);max-width:680px;font-size:18px}
+.hl{color:var(--blue);font-weight:600}
+
+/* NAV */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+header.scrolled{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);box-shadow:0 4px 20px rgba(10,37,72,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{font-family:var(--head);font-weight:800;font-size:18px;color:var(--white);letter-spacing:.02em}
+.brand span{color:var(--gold)}
+header.scrolled .brand{color:var(--navy)}
+.menu{display:flex;gap:28px;list-style:none}
+.menu a{font-family:var(--head);font-weight:600;font-size:14px;color:rgba(255,255,255,.88);transition:.2s}
+header.scrolled .menu a{color:var(--ink)}
+.menu a:hover{color:var(--gold)}
+header.scrolled .menu a:hover{color:var(--blue)}
+.menu-btn{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+header.scrolled .menu-btn{color:var(--navy)}
+
+/* HERO */
+.hero{background:radial-gradient(1200px 600px at 85% 10%,#1a4f97 0%,transparent 60%),linear-gradient(135deg,#071A35 0%,var(--navy) 55%,#0E3770 100%);color:#fff;padding:150px 0 110px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:460px;height:460px;border:60px solid rgba(255,194,14,.08);border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hello{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(26px,3vw,34px);color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(38px,5.4vw,64px);font-weight:800;margin:8px 0 14px;letter-spacing:-.01em}
+.hero .role{font-family:var(--head);font-weight:600;font-size:clamp(16px,1.6vw,20px);color:#CFE0F7;margin-bottom:22px}
+.hero p.intro{color:#D9E4F3;max-width:560px;font-size:18px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{font-family:var(--head);font-weight:700;font-size:15px;padding:15px 28px;border-radius:50px;transition:.25s;display:inline-flex;align-items:center;gap:8px}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:#fff;transform:translateY(-2px)}
+.btn-ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.portrait{position:relative;justify-self:center}
+.portrait .frame{width:min(400px,80vw);aspect-ratio:4/5;border-radius:220px 220px 26px 26px;overflow:hidden;border:6px solid rgba(255,255,255,.12);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.portrait .frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.portrait .badge{position:absolute;left:-34px;bottom:46px;background:#fff;color:var(--navy);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center}
+.portrait .badge b{font-family:var(--head);font-size:30px;color:var(--blue);line-height:1}
+.portrait .badge small{font-size:13px;line-height:1.3;color:var(--muted);max-width:120px}
+.portrait .badge2{left:auto;right:-26px;top:40px;bottom:auto}
+.portrait .badge2 b{color:var(--gold-deep)}
+
+/* STATS */
+.stats{margin-top:-56px;position:relative;z-index:5;padding:0}
+.stats-grid{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 24px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:var(--head);font-size:40px;font-weight:800;color:var(--navy);display:block;line-height:1.1}
+.stat b em{font-style:normal;color:var(--gold-deep)}
+.stat > span{color:var(--muted);font-size:15px}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.about-img{position:relative}
+.about-img img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.about-img::before{content:"";position:absolute;inset:-18px auto auto -18px;width:120px;height:120px;background:var(--gold);border-radius:var(--radius);z-index:-1}
+.about-text p{margin-bottom:16px;color:#3A4558}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.value{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.value i{font-style:normal;font-size:22px}
+.value h4{font-size:15px;margin-bottom:2px}
+.value p{font-size:14px;color:var(--muted);margin:0}
+
+/* SERVICES */
+.services{background:#fff}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;transition:.3s;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--gold);transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);background:#fff}
+.card:hover::after{width:100%}
+.card .ic{width:54px;height:54px;border-radius:14px;background:var(--blue-soft);display:grid;place-items:center;font-size:26px;margin-bottom:20px}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15.5px}
+.card ul{margin-top:12px;padding-left:18px;color:#3A4558;font-size:15px}
+.card li{margin-bottom:4px}
+
+/* METHOD */
+.method{background:linear-gradient(135deg,var(--navy),#0E3770);color:#fff}
+.method h2,.method h3{color:#fff}
+.method .section-lead{color:#C9D8EE}
+.method .eyebrow{color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px;counter-reset:s}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:30px 24px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--head);font-weight:800;font-size:44px;color:var(--gold);opacity:.9;display:block;margin-bottom:10px;line-height:1}
+.step h3{font-size:18px;margin-bottom:8px}
+.step p{color:#C9D8EE;font-size:15px}
+
+/* TIMELINE */
+.timeline{position:relative;margin-top:50px;max-width:900px}
+.timeline::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.t-item{display:grid;grid-template-columns:150px 1fr;gap:0;margin-bottom:34px;position:relative}
+.t-year{font-family:var(--head);font-weight:700;color:var(--blue);font-size:15px;padding-top:22px;padding-right:30px;text-align:right}
+.t-card{margin-left:34px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;position:relative;box-shadow:0 6px 18px -12px rgba(10,37,72,.2)}
+.t-card::before{content:"";position:absolute;left:-42px;top:24px;width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--gold)}
+.t-item.current .t-card::before{background:var(--gold);box-shadow:0 0 0 6px rgba(255,194,14,.25)}
+.t-card h3{font-size:18px}
+.t-card .co{font-family:var(--head);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:4px 0 12px}
+.t-card ul{padding-left:18px;color:#3A4558;font-size:15.5px}
+.t-card li{margin-bottom:6px}
+.t-card li b{color:var(--navy)}
+
+/* AWARDS */
+.awards{background:#fff}
+.award-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:stretch;margin-top:44px}
+.cert{background:var(--blue-soft);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:18px}
+.cert img{border-radius:12px;box-shadow:var(--shadow);max-height:460px;object-fit:contain;margin:0 auto;cursor:zoom-in}
+.cert h3{font-size:20px}
+.cert p{color:var(--muted);font-size:15.5px}
+.award-list{display:flex;flex-direction:column;gap:20px}
+.award{display:grid;grid-template-columns:190px 1fr;gap:20px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.award img{width:100%;height:100%;object-fit:cover;min-height:150px;cursor:zoom-in}
+.award div{padding:20px 20px 20px 0}
+.award .tag{display:inline-block;background:var(--gold);color:var(--navy);font-family:var(--head);font-weight:700;font-size:12px;padding:4px 10px;border-radius:30px;margin-bottom:8px}
+.award h4{font-size:17px;margin-bottom:6px}
+.award p{color:var(--muted);font-size:15px}
+
+/* GALLERY */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 30px}
+.filters button{font-family:var(--head);font-weight:600;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 20px;border-radius:40px;cursor:pointer;transition:.2s}
+.filters button.active,.filters button:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.gallery{columns:3 300px;column-gap:18px}
+.g-item{break-inside:avoid;margin-bottom:18px;border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in;background:#ddd}
+.g-item img{width:100%;transition:transform .5s}
+.g-item:hover img{transform:scale(1.05)}
+.g-item figcaption{position:absolute;inset:auto 0 0 0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(7,26,53,.85));color:#fff;font-size:14px;font-family:var(--head);font-weight:600;opacity:0;transform:translateY(10px);transition:.3s}
+.g-item:hover figcaption{opacity:1;transform:none}
+.g-item.hide{display:none}
+
+/* SKILLS / EDU */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px}
+.box h3{font-size:21px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.box h3 span{width:42px;height:42px;border-radius:12px;background:var(--blue-soft);display:grid;place-items:center;font-size:20px}
+.edu{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.edu:last-child{border:0}
+.edu b{font-family:var(--head);color:var(--navy);font-size:15.5px}
+.edu small{display:block;color:var(--muted);font-size:14.5px}
+.edu em{font-style:normal;font-family:var(--head);font-weight:700;color:var(--blue);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--bg);border:1px solid var(--line);border-radius:40px;padding:9px 16px;font-size:15px}
+.chip.k{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* CONTACT */
+.contact{background:linear-gradient(135deg,#071A35,var(--navy));color:#fff;text-align:center}
+.contact h2{color:#fff;font-size:clamp(30px,4vw,46px)}
+.contact .hello{display:block;margin-bottom:6px}
+.contact p.lead{color:#C9D8EE;max-width:640px;margin:14px auto 40px;font-size:18px}
+.c-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:900px;margin:0 auto}
+.c-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:26px 20px;transition:.25s}
+.c-item:hover{border-color:var(--gold);transform:translateY(-4px)}
+.c-item i{font-style:normal;font-size:26px;display:block;margin-bottom:8px}
+.c-item small{display:block;color:#9FB4D3;font-family:var(--head);font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.c-item b{font-family:var(--head);font-size:16px;word-break:break-word}
+footer{background:#051326;color:#8DA2C0;font-size:13.5px;padding:28px 0;text-align:center}
+footer p{max-width:820px;margin:0 auto 6px}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;background:rgba(5,19,38,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:30px}
+.lb.open{display:flex}
+.lb img{max-height:86vh;max-width:92vw;border-radius:10px}
+.lb .cap{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-family:var(--head);font-weight:600}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;font-size:28px;width:52px;height:52px;border-radius:50%;cursor:pointer}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px}.lb .nx{right:20px}
+.lb button:hover{background:var(--gold);color:var(--navy)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero-grid,.about-grid,.award-grid,.two-col{grid-template-columns:1fr}
+  .portrait{order:-1}
+  .cards{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media (max-width:760px){
+  section{padding:72px 0}
+  .menu{position:fixed;top:74px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 0;box-shadow:0 10px 20px rgba(0,0,0,.1);display:none}
+  .menu.open{display:flex}
+  .menu a{color:var(--ink)!important;display:block;padding:14px 6%}
+  .menu-btn{display:block}
+  .cards,.steps,.c-grid{grid-template-columns:1fr}
+  .timeline::before{left:8px}
+  .t-item{grid-template-columns:1fr}
+  .t-year{text-align:left;padding:0 0 8px 34px}
+  .t-card{margin-left:34px}
+  .t-card::before{left:-34px}
+  .award{grid-template-columns:1fr}
+  .award div{padding:0 20px 20px}
+  .portrait .badge{left:-6px}.portrait .badge2{left:auto;right:-6px}
+  .values{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="container nav">
+    <a href="#home" class="brand">Diệu Hương<span>.</span></a>
+    <button class="menu-btn" aria-label="Mở menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="#about">Giới thiệu</a></li>
+      <li><a href="#services">Chương trình</a></li>
+      <li><a href="#journey">Hành trình</a></li>
+      <li><a href="#awards">Ghi nhận</a></li>
+      <li><a href="#gallery">Hình ảnh</a></li>
+      <li><a href="#contact">Liên hệ</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <div class="hello">Xin chào!</div>
+      <h1>Nguyễn Lý<br>Diệu Hương</h1>
+      <div class="role">Chuyên viên Huấn luyện &amp; Đào tạo · Bảo hiểm Nhân thọ</div>
+      <p class="intro">13 năm đồng hành cùng đội ngũ tư vấn và quản lý kinh doanh bảo hiểm. Tôi tin rằng mỗi người tư vấn giỏi đều bắt đầu từ một lớp học tốt và một người huấn luyện chịu đi cùng họ đến tận buổi gặp khách hàng đầu tiên.</p>
+      <div class="cta">
+        <a href="#services" class="btn btn-gold">Xem chương trình đào tạo →</a>
+        <a href="#contact" class="btn btn-ghost">Liên hệ hợp tác</a>
+      </div>
+    </div>
+    <div class="portrait reveal">
+      <div class="frame"><img src="images/chan-dung.jpg" alt="Chân dung Nguyễn Lý Diệu Hương"></div>
+      <div class="badge"><b>92%</b><small>Tỉ lệ đậu chứng chỉ được ghi nhận</small></div>
+      <div class="badge badge2"><b>13</b><small>năm trong ngành bảo hiểm</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat"><b><span class="count" data-to="13">0</span><em>+</em></b><span>Năm kinh nghiệm bảo hiểm</span></div>
+      <div class="stat"><b><span class="count" data-to="3">0</span></b><span>Doanh nghiệp BHNT đã gắn bó</span></div>
+      <div class="stat"><b><span class="count" data-to="92">0</span><em>%</em></b><span>Pass rate thi chứng chỉ đại lý*</span></div>
+      <div class="stat"><b><span class="count" data-to="20">0</span><em>+</em></b><span>Năm kinh doanh &amp; quản lý thực tế</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-img reveal"><img src="images/kien-tao-tuong-lai.jpg" alt="Chị Diệu Hương tại sự kiện Kiến tạo tương lai"></div>
+    <div class="about-text reveal">
+      <div class="eyebrow">Về tôi</div>
+      <h2 class="section-title">Người đứng lớp, người huấn luyện, người đồng hành</h2>
+      <p>Tôi là <span class="hl">Nguyễn Lý Diệu Hương</span>, có 13 năm kinh nghiệm trong lĩnh vực bảo hiểm, chuyên về <span class="hl">đào tạo và phát triển đội ngũ</span>. Thế mạnh của tôi là đào tạo kỹ năng, coaching, truyền cảm hứng và đồng hành cùng đội ngũ trong suốt quá trình phát triển.</p>
+      <p>Trước khi bước vào nghề huấn luyện, tôi đã hơn 10 năm trực tiếp kinh doanh và quản lý cửa hàng. Vì vậy, bài giảng của tôi luôn gắn với thực tế bán hàng: nói được, làm được, và đo được kết quả.</p>
+      <div class="values">
+        <div class="value"><i>🎯</i><div><h4>Thực chiến</h4><p>Học xong là áp dụng được ngay với khách hàng.</p></div></div>
+        <div class="value"><i>🤝</i><div><h4>Đồng hành</h4><p>Theo sát học viên mới qua từng bước đầu tiên.</p></div></div>
+        <div class="value"><i>📈</i><div><h4>Đo lường</h4><p>Theo dõi kết quả sau đào tạo, cải tiến liên tục.</p></div></div>
+        <div class="value"><i>⚖️</i><div><h4>Chuẩn mực</h4><p>Tư vấn đúng quy định, đạo đức nghề nghiệp.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="head-row reveal">
+      <div>
+        <div class="eyebrow">Chương trình huấn luyện</div>
+        <h2 class="section-title">Tôi đào tạo những gì?</h2>
+      </div>
+      <p class="section-lead">Lộ trình xuyên suốt từ ngày đầu gia nhập đến khi trở thành người quản lý, dành cho cả tư vấn viên mới và đội ngũ trưởng phòng, trưởng khu vực kinh doanh.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="ic">📘</div><h3>Ôn thi chứng chỉ đại lý</h3><p>Luyện thi Luật Kinh doanh bảo hiểm theo kỳ thi của Bộ Tài chính, bám sát văn bản pháp luật hiện hành.</p><ul><li>Hệ thống câu hỏi trắc nghiệm</li><li>Mẹo ghi nhớ, bài thi thử</li></ul></div>
+      <div class="card reveal"><div class="ic">💬</div><h3>Kỹ năng bán hàng</h3><p>Chuỗi kỹ năng tư vấn chuyên nghiệp, học qua tình huống và role-play.</p><ul><li>Tiếp cận &amp; khai thác nhu cầu</li><li>Tư vấn giải pháp, xử lý từ chối</li><li>Chốt hồ sơ &amp; chăm sóc sau bán</li></ul></div>
+      <div class="card reveal"><div class="ic">🧩</div><h3>Kiến thức sản phẩm</h3><p>Giúp tư vấn viên hiểu đúng quyền lợi theo điều khoản, xác định khách hàng phù hợp và trình bày rõ ràng, trung thực.</p><ul><li>Sản phẩm chính &amp; sản phẩm bổ trợ</li><li>Cách kết hợp theo nhu cầu</li></ul></div>
+      <div class="card reveal"><div class="ic">🌱</div><h3>Coaching nhân sự mới</h3><p>Huấn luyện, kèm cặp tư vấn viên mới hoạt động hiệu quả trong những tháng đầu tiên.</p><ul><li>Kèm cặp thực chiến</li><li>Theo dõi hoạt động 30 ngày đầu</li></ul></div>
+      <div class="card reveal"><div class="ic">🧭</div><h3>Phát triển lãnh đạo</h3><p>Đồng hành cùng đội ngũ quản lý trong các chương trình phát triển lãnh đạo đại lý.</p><ul><li>Tuyển dụng &amp; dẫn dắt đội nhóm</li><li>Quản lý hoạt động &amp; tạo động lực</li></ul></div>
+      <div class="card reveal"><div class="ic">🎤</div><h3>Hội thảo &amp; sự kiện</h3><p>Tổ chức hội thảo khách hàng, hội thảo tuyển dụng, tập huấn sản phẩm mới và các chuyên đề nâng cao.</p><ul><li>Hội thảo khách hàng (GP/BOP)</li><li>Lễ tốt nghiệp, vinh danh</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Phương pháp</div>
+      <h2 class="section-title">Học để làm, làm để có kết quả</h2>
+      <p class="section-lead">Mỗi chương trình đều đi qua bốn bước, để kiến thức trên lớp trở thành hành động ngoài thị trường.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Lập kế hoạch</h3><p>Xác định mục tiêu đào tạo cùng khu vực kinh doanh, chọn đúng nội dung cho đúng đối tượng.</p></div>
+      <div class="step reveal"><h3>Đứng lớp</h3><p>Bài giảng ngắn gọn, nhiều tình huống, thực hành ngay tại lớp.</p></div>
+      <div class="step reveal"><h3>Kèm cặp</h3><p>Coaching sau lớp học, đồng hành khi học viên gặp khách hàng thật.</p></div>
+      <div class="step reveal"><h3>Đánh giá</h3><p>Báo cáo hiệu quả sau đào tạo, điều chỉnh để kết quả bền vững.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Hành trình nghề nghiệp</div>
+      <h2 class="section-title">Kinh nghiệm làm việc</h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item current reveal">
+        <div class="t-year">2019 – 2026</div>
+        <div class="t-card">
+          <h3>Giám sát Huấn luyện</h3>
+          <div class="co">Công ty Cổ phần BHNT Phú Hưng</div>
+          <ul>
+            <li><b>Triển khai đào tạo:</b> trực tiếp giảng dạy các chương trình kiến thức, kỹ năng bán hàng cho Tư vấn và Quản lý.</li>
+            <li><b>Coaching &amp; đồng hành:</b> huấn luyện, hỗ trợ nhân sự mới nhanh chóng bứt phá, nâng cao tỷ lệ thi đậu chứng chỉ và hoạt động hiệu quả.</li>
+            <li><b>Tối ưu &amp; đánh giá:</b> lập kế hoạch, theo dõi kết quả đào tạo, phối hợp với các khu vực kinh doanh hoàn thành mục tiêu chung.</li>
+            <li><b>Hội thảo &amp; kỹ năng:</b> rèn luyện năng lực thực chiến qua các lớp kỹ năng và hội thảo, thúc đẩy hiệu suất kinh doanh.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">2017 – 2019</div>
+        <div class="t-card">
+          <h3>Chuyên viên Huấn luyện Kinh doanh</h3>
+          <div class="co">Công ty BHNT Chubb Life</div>
+          <ul>
+            <li><b>Tổ chức &amp; vận hành:</b> lập kế hoạch, quản lý lịch mở lớp, đảm bảo chất lượng học viên tại văn phòng kinh doanh.</li>
+            <li><b>Hỗ trợ kinh doanh:</b> phối hợp tổ chức hội thảo khách hàng (GP/BOP), tập huấn sản phẩm mới và chuyên đề nâng cao.</li>
+            <li><b>Báo cáo &amp; tuân thủ:</b> báo cáo hiệu quả sau đào tạo, giám sát việc tuân thủ quy chế và đạo đức nghề nghiệp.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">2014 – 2017</div>
+        <div class="t-card">
+          <h3>Chuyên viên Huấn luyện Cộng sự</h3>
+          <div class="co">Công ty BHNT Prudential</div>
+          <ul>
+            <li><b>Đào tạo đại lý mới:</b> đứng lớp kiến thức sản phẩm, kỹ năng tư vấn và quy trình bán hàng; chuẩn bị kiến thức cho học viên thi chứng chỉ Bộ Tài chính.</li>
+            <li><b>Coaching &amp; hiệu suất:</b> theo sát học viên mới thực chiến, duy trì tỷ lệ đại lý hoạt động cao trong 30 ngày đầu gia nhập.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-year">2004 – 2018</div>
+        <div class="t-card">
+          <h3>Chủ cửa hàng / Quản lý điều hành</h3>
+          <div class="co">Cửa hàng Trang trí Nội thất Đông Hưng</div>
+          <ul>
+            <li><b>Tài chính &amp; vận hành:</b> quản lý toàn bộ hoạt động kinh doanh, dòng tiền, doanh thu – chi phí.</li>
+            <li><b>Tiếp thị &amp; bán hàng:</b> xây dựng chương trình khuyến mãi, trực tiếp tư vấn, chăm sóc khách hàng.</li>
+            <li><b>Hàng hóa &amp; nhân sự:</b> chuẩn hóa quy trình, đào tạo và giám sát nhân viên.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="awards" id="awards">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Ghi nhận</div>
+      <h2 class="section-title">Thành tích &amp; vinh danh</h2>
+      <p class="section-lead">Những ghi nhận dành cho đóng góp trong công tác đào tạo và phát triển đội ngũ.</p>
+    </div>
+    <div class="award-grid">
+      <div class="cert reveal">
+        <img src="images/chung-nhan-92.jpg" alt="Certificate of Appreciation – Chuyên viên Huấn luyện Xuất sắc" data-cap="Chuyên viên Huấn luyện Xuất sắc – Pass rate 92%">
+        <div>
+          <h3>Chuyên viên Huấn luyện Xuất sắc</h3>
+          <p>Certificate of Appreciation ghi nhận <span class="hl">tỉ lệ Pass Rate 92%</span>, do Trưởng bộ phận Đào tạo Đại lý (Head of Agency Training) trao tặng.</p>
+        </div>
+      </div>
+      <div class="award-list">
+        <div class="award reveal">
+          <img src="images/vinh-danh-q3-2021.jpg" alt="Ghi nhận thành tích DT Quý III.2021" data-cap="Ghi nhận thành tích DT Quý III.2021">
+          <div><span class="tag">Quý III.2021</span><h4>Ghi nhận thành tích đào tạo</h4><p>Vinh danh chuyên viên đào tạo tiêu biểu, đại diện Văn phòng Lâm Đồng.</p></div>
+        </div>
+        <div class="award reveal">
+          <img src="images/nhan-chung-nhan.jpg" alt="Nhận chứng nhận cùng ban lãnh đạo" data-cap="Nhận chứng nhận ghi nhận kết quả huấn luyện">
+          <div><span class="tag">Chứng nhận</span><h4>Trao chứng nhận cùng ban lãnh đạo</h4><p>Khoảnh khắc nhận chứng nhận ghi nhận kết quả huấn luyện.</p></div>
+        </div>
+        <div class="award reveal">
+          <img src="images/vinh-danh-online.jpg" alt="Vinh danh trực tuyến Vùng Miền Trung 01" data-cap="Vinh danh trực tuyến – Vùng Miền Trung 01">
+          <div><span class="tag">Vinh danh</span><h4>Vinh danh trực tuyến</h4><p>Lễ ghi nhận thành tích khu vực tổ chức theo hình thức trực tuyến.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Hình ảnh hoạt động</div>
+      <h2 class="section-title">Những khoảnh khắc cùng đội ngũ</h2>
+    </div>
+    <div class="filters">
+      <button class="active" data-f="all">Tất cả</button>
+      <button data-f="team">Đào tạo &amp; đội ngũ</button>
+      <button data-f="seminar">Hội thảo khách hàng</button>
+      <button data-f="grad">Lễ tốt nghiệp</button>
+    </div>
+    <div class="gallery">
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/aldp-dung-lop.jpg" alt="Đứng lớp chương trình Phát triển Lãnh đạo"><figcaption>Đứng lớp chương trình Phát triển Lãnh đạo (ALDP)</figcaption></figure>
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/doi-ngu-mien-trung.jpg" alt="Đội ngũ Miền Trung"><figcaption>Hội nghị cùng đội ngũ Miền Trung</figcaption></figure>
+      <figure class="g-item" data-c="seminar"><img loading="lazy" src="images/hoi-thao-03.jpg" alt="Hội thảo khách hàng"><figcaption>Hội thảo khách hàng</figcaption></figure>
+      <figure class="g-item" data-c="grad"><img loading="lazy" src="images/tot-nghiep-02.jpg" alt="Lễ tốt nghiệp học viên"><figcaption>Lễ tốt nghiệp học viên</figcaption></figure>
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/doi-ngu-01.jpg" alt="Chương trình phát triển lãnh đạo"><figcaption>Cùng học viên chương trình phát triển lãnh đạo</figcaption></figure>
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/doi-ngu-06.jpg" alt="Đội ngũ kinh doanh"><figcaption>Cùng đội ngũ kinh doanh</figcaption></figure>
+      <figure class="g-item" data-c="grad"><img loading="lazy" src="images/tot-nghiep-04.jpg" alt="Chúc mừng học viên"><figcaption>Chúc mừng học viên hoàn thành khóa học</figcaption></figure>
+      <figure class="g-item" data-c="seminar"><img loading="lazy" src="images/hoi-thao-01.jpg" alt="Trình bày tại hội thảo"><figcaption>Trình bày tại hội thảo khách hàng</figcaption></figure>
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/doi-ngu-03.jpg" alt="Hội nghị đội ngũ kinh doanh"><figcaption>Hội nghị đội ngũ kinh doanh</figcaption></figure>
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/doi-ngu-05.jpg" alt="Sự kiện hoạch định chiến lược"><figcaption>Sự kiện hoạch định chiến lược kinh doanh</figcaption></figure>
+      <figure class="g-item" data-c="grad"><img loading="lazy" src="images/tot-nghiep-03.jpg" alt="Lễ tốt nghiệp và trao chứng chỉ"><figcaption>Lễ tốt nghiệp &amp; trao chứng chỉ</figcaption></figure>
+      <figure class="g-item" data-c="seminar"><img loading="lazy" src="images/hoi-thao-02.jpg" alt="Không gian hội thảo"><figcaption>Không gian hội thảo khách hàng</figcaption></figure>
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/doi-ngu-04.jpg" alt="Đội ngũ trẻ"><figcaption>Gặp gỡ đội ngũ tư vấn</figcaption></figure>
+      <figure class="g-item" data-c="team"><img loading="lazy" src="images/doi-ngu-02.jpg" alt="Tại văn phòng kinh doanh"><figcaption>Tại văn phòng kinh doanh</figcaption></figure>
+      <figure class="g-item" data-c="grad"><img loading="lazy" src="images/tot-nghiep-01.jpg" alt="Lễ tốt nghiệp"><figcaption>Lễ tốt nghiệp học viên</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- EDU & SKILLS -->
+<section style="background:#fff">
+  <div class="container two-col">
+    <div class="box reveal">
+      <h3><span>🎓</span>Học vấn &amp; chứng chỉ</h3>
+      <div class="edu"><div><b>Đại học Đà Lạt</b><small>Cử nhân chuyên ngành Lịch sử</small></div><em>2000 – 2004</em></div>
+      <div class="edu"><div><b>Đại học Đà Lạt</b><small>Chứng chỉ Nghiệp vụ Sư phạm</small></div><em>2005</em></div>
+    </div>
+    <div class="box reveal">
+      <h3><span>⭐</span>Kỹ năng chuyên môn</h3>
+      <div class="chips">
+        <span class="chip k">Kỹ năng đứng lớp</span>
+        <span class="chip k">Coaching &amp; đồng hành nhân sự mới</span>
+        <span class="chip k">Tổ chức sự kiện &amp; hội thảo tuyển dụng</span>
+        <span class="chip">Làm việc nhóm</span>
+        <span class="chip">Truyền cảm hứng</span>
+        <span class="chip">Lập kế hoạch đào tạo</span>
+        <span class="chip">Đánh giá hiệu quả sau đào tạo</span>
+        <span class="chip">Quản lý kinh doanh &amp; vận hành</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container reveal">
+    <span class="hello">Xin cảm ơn!</span>
+    <h2>Cùng xây dựng đội ngũ vững mạnh</h2>
+    <p class="lead">Mong muốn được phát huy kinh nghiệm và năng lực để tạo ra giá trị cho tổ chức và đội ngũ. Rất vui được kết nối với anh chị.</p>
+    <div class="c-grid">
+      <a class="c-item" href="tel:0903161469"><i>📞</i><small>Điện thoại</small><b>0903.161.469</b></a>
+      <a class="c-item" href="mailto:nguyenlydieuhuong@gmail.com"><i>✉️</i><small>Email</small><b>nguyenlydieuhuong@gmail.com</b></a>
+      <div class="c-item"><i>📍</i><small>Khu vực</small><b>Đà Lạt, Lâm Đồng</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Nguyễn Lý Diệu Hương. Trang giới thiệu năng lực cá nhân, không phải trang thông tin chính thức của doanh nghiệp bảo hiểm nào.</p>
+  <p>* Số liệu theo chứng nhận nội bộ đã nhận. Thông tin về sản phẩm và quyền lợi bảo hiểm luôn căn cứ theo quy tắc, điều khoản hợp đồng và tài liệu chính thức của doanh nghiệp bảo hiểm.</p>
+</footer>
+
+<div class="lb" id="lb">
+  <button class="x" aria-label="Đóng">×</button>
+  <button class="pv" aria-label="Ảnh trước">‹</button>
+  <img alt="">
+  <button class="nx" aria-label="Ảnh sau">›</button>
+  <div class="cap"></div>
+</div>
+
+<script>
+// header on scroll
+const hd=document.querySelector('header');
+const onScroll=()=>hd.classList.toggle('scrolled',scrollY>40);
+addEventListener('scroll',onScroll);onScroll();
+document.querySelectorAll('.menu a').forEach(a=>a.onclick=()=>document.querySelector('.menu').classList.remove('open'));
+
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('.count').forEach(c=>{
+    const to=+c.dataset.to;let n=0;const st=Math.max(1,Math.ceil(to/40));
+    const t=setInterval(()=>{n=Math.min(to,n+st);c.textContent=n;if(n>=to)clearInterval(t)},30);
+  });
+  io.unobserve(e.target);
+}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// gallery filter
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');const f=b.dataset.f;
+  document.querySelectorAll('.g-item').forEach(g=>g.classList.toggle('hide',f!=='all'&&g.dataset.c!==f));
+});
+
+// lightbox
+const lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('.cap');
+let list=[],idx=0;
+function show(i){idx=(i+list.length)%list.length;const im=list[idx];lbImg.src=im.src;lbCap.textContent=im.dataset.cap||im.closest('figure')?.querySelector('figcaption')?.textContent||im.alt}
+document.querySelectorAll('.g-item img,.cert img,.award img').forEach(img=>img.addEventListener('click',()=>{
+  list=[...document.querySelectorAll('.g-item:not(.hide) img,.cert img,.award img')];
+  lb.classList.add('open');show(list.indexOf(img));
+}));
+lb.querySelector('.x').onclick=()=>lb.classList.remove('open');
+lb.querySelector('.pv').onclick=e=>{e.stopPropagation();show(idx-1)};
+lb.querySelector('.nx').onclick=e=>{e.stopPropagation();show(idx+1)};
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+</script>
+</body>
+</html>
